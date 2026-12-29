@@ -1,0 +1,73 @@
+/**
+ * @name Vice City (Phoenix Native)
+ * @author Equicord Phoenix Adaptation
+ * @version 2.6.0
+ * @description Faithful GPUI port of Discord's official Vice City (HEXAGON ID 23) theme using exact base/text tokens and native backdrop rendering.
+ */
+
+:root {
+    /* Official HEXAGON ID 23 diagonal gradient (135deg: #4645ff -> #af01f3 -> #ff6698 -> #f89a03) */
+    --background-image: url("https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/assets/vice-city.png");
+
+    /*
+     * Phoenix paints this colour at 70% over the gradient. Fitted against screenshots
+     * of the official theme (the stock #00001a came out darker and bluer).
+     */
+    --background-primary: #160219;
+    --background-secondary: #080a18;
+    --background-tertiary: #060712;
+
+    /*
+     * Keep background-base-lower & background-base-lowest unset so theme_engine.rs
+     * clears them to transparent over the Vice City gradient (chat, channels, server rail),
+     * while keeping background-base-low opaque (alpha 0.99 bypasses the 0xff clear check)
+     * so Settings and modals stay solid dark navy like the official Vice City theme.
+     */
+    --background-base-low: rgba(16, 21, 34, 0.99);
+
+    /* Chat input bar: light pink veil over the gradient */
+    --chat-background-default: rgba(250, 105, 135, 0.1);
+    --chat-background: rgba(250, 105, 135, 0.1);
+    --channeltextarea-background: rgba(250, 105, 135, 0.1);
+    --input-background-default: rgba(0, 0, 0, 0.12);
+
+    /* Grey hint text in the message box ("Conversar em #...") */
+    --input-placeholder-text-default: #929093;
+    --channel-text-area-placeholder: #929093;
+
+    /* Grey line linking a reply to the original message */
+    --spine-default: #757477;
+    --interactive-muted: #757477;
+
+    /* Solid dark navy surfaces for modals, Settings and popouts */
+    --background-floating: #101522;
+    --modal-background: #101522;
+    --background-surface-high: #101522;
+    --background-surface-higher: #161b2b;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+
+    /* Translucent cards, buttons and selected rows */
+    --card-primary-bg: rgba(255, 255, 255, 0.06);
+    --card-background-default: rgba(255, 255, 255, 0.06);
+    --control-secondary-background-default: rgba(255, 255, 255, 0.067);
+    --background-mod-normal: rgba(110, 150, 140, 0.14);
+    --background-mod-strong: rgba(110, 150, 140, 0.14);
+    --background-modifier-selected: rgba(110, 150, 140, 0.14);
+
+    /* Official HEXAGON ID 23 brand & warm dark-mode text */
+    --brand-500: #5865f2;
+    --header-primary: #fff5e5;
+    --text-normal: #f4ebe0;
+    --text-muted: #b8adc2;
+}
+
+/* Settings left column: it shares background-base-lower with the chat, so paint it on its own */
+#user-settings-sidebar-landmark {
+    background-color: #0c111e;
+}
+
+/* Bottom-left user panel: translucent like the official theme */
+#user-panels,
+#user-panels-card {
+    background-color: rgba(0, 0, 20, 0.1);
+}

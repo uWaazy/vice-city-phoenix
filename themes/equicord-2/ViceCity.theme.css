@@ -1,13 +1,13 @@
 /**
  * @name Vice City (Phoenix Native)
  * @author Equicord Phoenix Adaptation
- * @version 2.5.1
+ * @version 2.6.0
  * @description Faithful GPUI port of Discord's official Vice City (HEXAGON ID 23) theme using exact base/text tokens and native backdrop rendering.
  */
 
 :root {
     /* Official HEXAGON ID 23 diagonal gradient (135deg: #4645ff -> #af01f3 -> #ff6698 -> #f89a03) */
-    --background-image: url("https://files.catbox.moe/hh40w5.png");
+    --background-image: url("https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/assets/vice-city.png");
 
     /*
      * Phoenix paints this colour at 70% over the gradient. Fitted against screenshots

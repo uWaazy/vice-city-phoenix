@@ -31,6 +31,7 @@ An unofficial theme inspired by Discord's Vice City, featuring sunset colors, ho
 | **Vice City** | [Download CSS](https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/themes/equicord-2/ViceCity.theme.css) | Main theme, used on Equicord-2 for Windows. |
 | **Vice City Light** | [Download CSS](https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/themes/equicord-2/variants/ViceCity-Light.theme.css) | Lighter sunset-inspired variant. |
 | **Vice City Dark** | [Download CSS](https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/themes/equicord-2/variants/ViceCity-Dark.theme.css) | Near-black background with hot pink accents. Latest colors are untested. |
+| **Vice City Plum** | [Download CSS](https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/themes/equicord-2/variants/ViceCity-Plum.theme.css) | Flat deep plum and pink, without the gradient. |
 | **Vice City for oncord** | [Download CSS](https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/themes/oncord/ViceCity-oncord.theme.css) | Experimental, untested version for oncord. |
 
 ## Compatibility
