@@ -1,0 +1,38 @@
+/**
+ * @name Vice City Light
+ * @author Equicord Phoenix Adaptation
+ * @version 1.1.0
+ * @description Lighter sunset take on Vice City. White text stays readable.
+ */
+:root {
+    --background-image: url("https://files.catbox.moe/hh40w5.png");
+    --background-primary: #7a4a80;
+    --background-secondary: #83507f;
+    --background-tertiary: #6c4278;
+    --background-base-low: rgba(112, 68, 118, 0.99);
+    --chat-background-default: rgba(255, 190, 205, 0.08);
+    --chat-background: rgba(255, 190, 205, 0.08);
+    --channeltextarea-background: rgba(255, 190, 205, 0.1);
+    --input-background-default: rgba(40, 10, 50, 0.18);
+    --background-floating: #5f3a69;
+    --modal-background: #5f3a69;
+    --background-surface-high: #5f3a69;
+    --background-surface-higher: #6c4278;
+    --border-subtle: rgba(255, 225, 240, 0.18);
+    --brand-500: #d63c9c;
+    --header-primary: #ffffff;
+    --text-strong: #ffffff;
+    --text-default: #fbf0f8;
+    --text-normal: #fbf0f8;
+    --text-muted: #e6d3e6;
+    --text-subtle: #e6d3e6;
+    --input-placeholder-text-default: #d3bdd5;
+    --channel-text-area-placeholder: #d3bdd5;
+    --spine-default: #c3a6c6;
+    --interactive-muted: #b797bb;
+}
+
+/* Settings left column */
+#user-settings-sidebar-landmark {
+    background-color: #663d70;
+}

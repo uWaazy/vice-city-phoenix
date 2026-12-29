@@ -1,0 +1,22 @@
+/**
+ * @name Vice City (oncord)
+ * @description Unofficial Vice City port for oncord. Colour variables only.
+ * @version 1.0.0
+ */
+:root {
+    --oncord-gradient: linear-gradient(135deg, #29186f, #400968 30%, #4d1347 55%, #5a2631 75%, #593507);
+
+    /* Fallback for an oncord without gradients */
+    --background-primary: #3f0862;
+    --background-secondary: #35106a;
+
+    --background-base-low: #101522;
+    --background-floating: #101522;
+    --modal-background: #101522;
+    --background-surface-higher: #161b2b;
+
+    --brand-500: #5865f2;
+    --header-primary: #fff5e5;
+    --text-normal: #f4ebe0;
+    --text-muted: #b8adc2;
+}

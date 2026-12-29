@@ -1,0 +1,49 @@
+/**
+ * @name Vice City Dark
+ * @author Equicord Phoenix Adaptation
+ * @version 1.1.0
+ * @description Near-black take on Vice City with hot pink highlights.
+ */
+:root {
+    --background-image: url("https://files.catbox.moe/hh40w5.png");
+    --background-primary: #05000a;
+    --background-secondary: #04020a;
+    --background-tertiary: #020106;
+    --background-base-lower: rgba(3, 0, 10, 0.55);
+    --background-base-lowest: rgba(3, 0, 10, 0.62);
+    --background-base-low: rgba(9, 9, 18, 0.99);
+    --chat-background-default: rgba(250, 105, 135, 0.08);
+    --chat-background: rgba(250, 105, 135, 0.08);
+    --channeltextarea-background: rgba(250, 105, 135, 0.08);
+    --input-background-default: rgba(0, 0, 0, 0.2);
+    --background-floating: #0a0a14;
+    --modal-background: #0a0a14;
+    --background-surface-high: #0a0a14;
+    --background-surface-higher: #11111f;
+    --border-subtle: rgba(255, 79, 168, 0.28);
+    --brand-500: #ff2d95;
+    --control-brand-foreground: #ff5cad;
+    --text-brand: #ff6ab5;
+    --text-link: #ff7ac6;
+    --background-brand: #ff2d95;
+    --background-mod-hover: rgba(255, 45, 149, 0.12);
+    --background-mod-selected: rgba(255, 45, 149, 0.24);
+    --background-modifier-hover: rgba(255, 45, 149, 0.12);
+    --background-modifier-selected: rgba(255, 45, 149, 0.24);
+    --interactive-background-hover: rgba(255, 45, 149, 0.12);
+    --interactive-background-selected: rgba(255, 45, 149, 0.24);
+    --mention-foreground: #ff8fcb;
+    --mention-background: rgba(255, 45, 149, 0.22);
+    --header-primary: #fff5e5;
+    --text-normal: #eee4da;
+    --text-muted: #a99db5;
+    --input-placeholder-text-default: #8b878f;
+    --channel-text-area-placeholder: #8b878f;
+    --spine-default: #ff4fa8;
+    --interactive-muted: #8a5a76;
+}
+
+/* Settings left column */
+#user-settings-sidebar-landmark {
+    background-color: #06060e;
+}
