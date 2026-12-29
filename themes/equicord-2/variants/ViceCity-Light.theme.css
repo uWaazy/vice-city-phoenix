@@ -1,11 +1,11 @@
 /**
  * @name Vice City Light
  * @author Equicord Phoenix Adaptation
- * @version 1.1.0
+ * @version 1.2.0
  * @description Lighter sunset take on Vice City. White text stays readable.
  */
 :root {
-    --background-image: url("https://files.catbox.moe/hh40w5.png");
+    --background-image: url("https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/assets/vice-city.png");
     --background-primary: #7a4a80;
     --background-secondary: #83507f;
     --background-tertiary: #6c4278;

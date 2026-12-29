@@ -1,11 +1,11 @@
 /**
  * @name Vice City Dark
  * @author Equicord Phoenix Adaptation
- * @version 1.1.0
+ * @version 1.2.0
  * @description Near-black take on Vice City with hot pink highlights.
  */
 :root {
-    --background-image: url("https://files.catbox.moe/hh40w5.png");
+    --background-image: url("https://raw.githubusercontent.com/uWaazy/vice-city-phoenix/main/assets/vice-city.png");
     --background-primary: #05000a;
     --background-secondary: #04020a;
     --background-tertiary: #020106;
