@@ -75,13 +75,3 @@ If Discord closes unexpectedly after enabling the theme in Equicord-2 on Windows
 This is an unofficial fan project and is not affiliated with, endorsed by or sponsored by Discord or Rockstar Games.
 
 Client modifications are against Discord's Terms of Service. Use at your own discretion.
-
----
-
-<div align="center">
-
-Made by [uWaazy](https://github.com/uWaazy)
-
-If you enjoy the theme, consider giving this repository a ⭐.
-
-</div>
